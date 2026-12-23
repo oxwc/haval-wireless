@@ -1,0 +1,29 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer rounded Android Auto triangle (Stock Blue two-tone) -->
+    <!-- Full base (#2196F3) -->
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M54,2.2 A6.5,6.5 0,0 0,48.37 5.45 L5.18,80.25 A6.5,6.5 0,0 0,10.81 90 H97.19 A6.5,6.5 0,0 0,102.82 80.25 L59.63,5.45 A6.5,6.5 0,0 0,54 2.2 Z" />
+    <!-- Right half (#1E88E5) -->
+    <path
+        android:fillColor="#1E88E5"
+        android:pathData="M54,2.2 A6.5,6.5 0,0 1,59.63 5.45 L102.82,80.25 A6.5,6.5 0,0 1,97.19 90 H54 Z" />
+    <!-- Subtle shadow cast by inner chevron onto right wing -->
+    <path
+        android:fillColor="#000000"
+        android:fillAlpha="0.14"
+        android:pathData="M54,33.85 L97.19,90 H54 Z" />
+    <!-- Inner protruding navigation chevron (Stock White/Grey two-tone) -->
+    <!-- Full base (#F5F5F5) -->
+    <path
+        android:fillColor="#F5F5F5"
+        android:pathData="M54,33.85 L15.7,101.1 L17.9,103.4 L54,90.0 L90.1,103.4 L92.3,101.1 Z" />
+    <!-- Right half (#E0E0E0) -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M54,33.85 L92.3,101.1 L90.1,103.4 L54,90.0 Z" />
+</vector>

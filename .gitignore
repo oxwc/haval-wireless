@@ -1,0 +1,14 @@
+# Build artifacts & release assets
+wireless-aa/build/
+wireless-aa/releases/
+*.apk
+*.idsig
+!deps/AndroidAuto.apk
+
+# Stock head-unit extractions (build inputs, committed so CI and
+# contributors can build without a head-unit dump)
+
+# OS / caches
+.DS_Store
+__pycache__/
+*.pyc

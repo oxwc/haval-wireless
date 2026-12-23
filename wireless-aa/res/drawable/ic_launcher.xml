@@ -1,0 +1,37 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 1:1 copy of stock Haval common_android_auto_icon01.png (81x81) in Redline palette, transparent background -->
+    <group
+        android:scaleX="1.6200"
+        android:scaleY="1.6200"
+        android:translateX="-11.610"
+        android:translateY="-12.420">
+        <!-- Outer A-frame (left/base Redline) -->
+        <path
+            android:fillColor="#D32F2F"
+            android:pathData="M 37.841,18.546 A 3.080,3.080 0 0,1 43.159,18.546 L 64.537,55.103 A 2.940,2.940 0 0,1 61.999,59.527 L 56.387,59.527 A 0.367,0.367 0 0,1 56.065,59.336 L 41.849,33.371 A 1.538,1.538 0 0,0 39.151,33.371 L 24.935,59.336 A 0.367,0.367 0 0,1 24.613,59.527 L 19.001,59.527 A 2.940,2.940 0 0,1 16.463,55.103 Z" />
+        <!-- Inner navigation arrow (left/base silver-white) -->
+        <path
+            android:fillColor="#D7DCE2"
+            android:pathData="M 40.265,35.706 A 0.267,0.267 0 0,1 40.735,35.706 L 56.228,64.005 A 0.853,0.853 0 0,1 55.200,65.220 L 40.836,60.214 A 1.020,1.020 0 0,0 40.164,60.214 L 25.800,65.220 A 0.853,0.853 0 0,1 24.772,64.005 Z" />
+    </group>
+    <!-- Right-half two-tone shading -->
+    <group>
+        <clip-path android:pathData="M54,0 H108 V108 H54 Z" />
+        <group
+            android:scaleX="1.6200"
+            android:scaleY="1.6200"
+            android:translateX="-11.610"
+            android:translateY="-12.420">
+            <path
+                android:fillColor="#B71C1C"
+                android:pathData="M 37.841,18.546 A 3.080,3.080 0 0,1 43.159,18.546 L 64.537,55.103 A 2.940,2.940 0 0,1 61.999,59.527 L 56.387,59.527 A 0.367,0.367 0 0,1 56.065,59.336 L 41.849,33.371 A 1.538,1.538 0 0,0 39.151,33.371 L 24.935,59.336 A 0.367,0.367 0 0,1 24.613,59.527 L 19.001,59.527 A 2.940,2.940 0 0,1 16.463,55.103 Z" />
+            <path
+                android:fillColor="#B8C0CA"
+                android:pathData="M 40.265,35.706 A 0.267,0.267 0 0,1 40.735,35.706 L 56.228,64.005 A 0.853,0.853 0 0,1 55.200,65.220 L 40.836,60.214 A 1.020,1.020 0 0,0 40.164,60.214 L 25.800,65.220 A 0.853,0.853 0 0,1 24.772,64.005 Z" />
+        </group>
+    </group>
+</vector>

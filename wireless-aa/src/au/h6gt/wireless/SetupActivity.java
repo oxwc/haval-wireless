@@ -28,8 +28,8 @@ import android.widget.TextView;
  * satisfy before the first wireless-AA session, with direct action buttons per
  * row. Exitable at any time ("Later"); if abandoned before completion it
  * reopens on the next app launch, and the main screen keeps a "Setup" button
- * to re-run it. Completing (or starting a session from here) marks
- * {@code setup_done} so it never shows again.
+ * to re-run it. Starting a session from here, or any session that connects
+ * successfully, marks {@code setup_done} so it never shows again.
  */
 public final class SetupActivity extends Activity {
 

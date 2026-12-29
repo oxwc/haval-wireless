@@ -285,6 +285,10 @@ public final class WirelessAaService extends Service {
             activateMediaSession();
             if (voiceKeyMonitor != null) voiceKeyMonitor.start();
             Log.i(TAG, "Projection video ready. Opening Wireless AA.");
+            // A working session proves setup is finished, however it was started,
+            // so the wizard does not reopen on the next launch.
+            getSharedPreferences(MainActivity.PREFS, MODE_PRIVATE).edit()
+                    .putBoolean("setup_done", true).apply();
             Intent i = new Intent(this, MainActivity.class);
             i.putExtra("projection_active", true);
             i.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TOP

@@ -10,6 +10,8 @@ public class GalReceiver {
     public static final int AUDIO_FOCUS_STATE_LOSS_TRANSIENT_CAN_DUCK = 4;
     public static final int AUDIO_FOCUS_STATE_LOSS_TRANSIENT = 5;
     public static final int AUDIO_FOCUS_STATE_GAIN_TRANSIENT_GUIDANCE_ONLY = 7;
+    // Not a compile-time constant, so the value is read from the stock class at runtime.
+    public static int NAVIGATION_FOCUS_STATE_PROJECTED;
 
     public interface AppMessageListener {
         void onBatteryStatusNotification(int batteryLevel, int timeRemainingSeconds, boolean criticalBattery);
@@ -39,5 +41,6 @@ public class GalReceiver {
     public void start(Transport transport) {}
     public void stop(Transport.StopReason reason) {}
     public void setAudioFocus(int state, boolean unsolicited) {}
+    public void sendNavigationFocusState(int state) {}
     public void destroy() {}
 }

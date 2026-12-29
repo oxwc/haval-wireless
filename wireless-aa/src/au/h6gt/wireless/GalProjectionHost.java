@@ -439,7 +439,13 @@ public final class GalProjectionHost {
                         listener.onProjectionState(false);
                         listener.onLinkLost("GAL " + r);
                     }
-                    @Override public void onNavigationFocusRequest(int f) {}
+                    @Override public void onNavigationFocusRequest(int f) {
+                        // Maps waits for this answer before starting a route. Like the
+                        // stock receiver, always grant navigation focus to the phone.
+                        if (galReceiver == null) return;
+                        galReceiver.sendNavigationFocusState(GalReceiver.NAVIGATION_FOCUS_STATE_PROJECTED);
+                        android.util.Log.i("H6GTWirelessAA", "Navigation focus granted to phone (request=" + f + ")");
+                    }
                     @Override public void onPoorWirelessNetworkConnectivity() {
                         listener.onLog("Poor wireless connectivity");
                     }

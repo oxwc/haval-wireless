@@ -6,11 +6,13 @@
 
 Direct **wireless Android Auto** for the Australian-spec GWM Haval H6GT head unit (`B03G_R` / `gwmv3`, Android 9). It installs as one APK under `/data` with no dongle and no system partition changes. The same app also unlocks **native wireless CarPlay** (using the stock CarPlay pathway and home screen icon) and includes an Engineer Menu shortcut.
 
+Wireless Android Auto has also been tested on the Australian **Haval H6 (non-GT)**, head unit `B01G`. See [Firmware compatibility](#firmware-compatibility) for what has been checked on each car.
+
 | | |
 |---|---|
-| **Current release** | v0.80 (`wireless-aa-v0.80.apk`), [Releases](https://github.com/oxwc/haval-wireless/releases) |
+| **Current release** | v0.81 (`wireless-aa-v0.81.apk`), [Releases](https://github.com/oxwc/haval-wireless/releases) |
 | **Package** | `au.h6gt.wireless` |
-| **Verified firmware** | `S018A02XKN17011` (`B03G_R`, `gwmv3-HW14`, Android 9) |
+| **Verified firmware** | H6GT: `S018A02XKN17011` (`B03G_R`, `gwmv3-HW14`, Android 9)<br>H6 (partly tested): `S018A02XKN11013` (`B01G`, `gwmv3-HW14`, Android 9) |
 | **Uninstall** | `adb uninstall au.h6gt.wireless` |
 
 ## What you need
@@ -36,7 +38,7 @@ Direct **wireless Android Auto** for the Australian-spec GWM Haval H6GT head uni
 
 3. **Install the APK.**
    ```sh
-   adb install -r wireless-aa-v0.80.apk
+   adb install -r wireless-aa-v0.81.apk
    ```
 
 4. **Grant log access** (needed for the steering-wheel Voice button and stock UI events):
@@ -116,7 +118,8 @@ adb shell "tar -czf /sdcard/h6gt_appdata.tgz /data/data/au.h6gt.wireless"
 
 | Firmware | Head unit | Verified live | Notes |
 |---|---|---|---|
-| `S018A02XKN17011` | AU H6GT (`B03G_R` / `gwmv3-HW14`) | v0.78 | v0.80 built and ready to test |
+| `S018A02XKN17011` | AU H6GT (`B03G_R` / `gwmv3-HW14`) | v0.78 | v0.81 built and ready to test |
+| `S018A02XKN11013` | AU H6 non-GT (`B01G` / `gwmv3-HW14`) | v0.80 plus the v0.81 navigation fix | Wireless AA connects, and routes start from the car screen. Not yet tested: sessions over 10 minutes, reversing camera, instrument cluster, steering-wheel Voice button, wireless CarPlay |
 
 ## Build from source
 
